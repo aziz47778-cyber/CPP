@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Введение", "Введение\Введение.vcxproj", "{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1. Введение", "1. Введение", "{1A13FB10-467A-4473-99A3-70C0C94545DA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Математические_функции", "Математические_функции\Математические_функции.vcxproj", "{35A7D65E-7488-4E37-B062-F88D891AD730}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Debug|x64 = Debug|x64
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Debug|Win32.ActiveCfg = Debug|Win32
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Debug|Win32.Build.0 = Debug|Win32
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Debug|x64.ActiveCfg = Debug|x64
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Debug|x64.Build.0 = Debug|x64
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Release|Win32.ActiveCfg = Release|Win32
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Release|Win32.Build.0 = Release|Win32
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Release|x64.ActiveCfg = Release|x64
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266}.Release|x64.Build.0 = Release|x64
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Debug|Win32.ActiveCfg = Debug|Win32
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Debug|Win32.Build.0 = Debug|Win32
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Debug|x64.ActiveCfg = Debug|x64
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Debug|x64.Build.0 = Debug|x64
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Release|Win32.ActiveCfg = Release|Win32
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Release|Win32.Build.0 = Release|Win32
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Release|x64.ActiveCfg = Release|x64
+		{35A7D65E-7488-4E37-B062-F88D891AD730}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BB53A5CB-EA54-4E6D-B814-DB2CAF6D8266} = {1A13FB10-467A-4473-99A3-70C0C94545DA}
+		{35A7D65E-7488-4E37-B062-F88D891AD730} = {1A13FB10-467A-4473-99A3-70C0C94545DA}
+	EndGlobalSection
+EndGlobal
